@@ -1,0 +1,10 @@
+{
+  "name": "golden-set",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn real chatbot answers into tests. Chrome extension and starter test packs, by min15x.",
+  "homepage": "https://min15x.com",
+  "license": "MIT",
+  "scripts": { "test": "node --test", "packs": "node scripts/build-packs.mjs" }
+}

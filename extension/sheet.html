@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Result sheet</title>
+<link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+<div class="bar">
+  <label><input id="all" type="checkbox"> Include the answers it got right</label>
+  <button id="print" type="button">Print or save as PDF</button>
+</div>
+<article>
+  <h1 id="title"></h1>
+  <p id="lead"></p>
+  <div id="tiles" role="img"></div>
+  <ul id="key"></ul>
+  <div id="cases"></div>
+  <p class="made">Checked by hand with Golden Set by <a href="https://min15x.com/?utm_source=golden-set&utm_medium=sheet">min15x</a>. <span id="date"></span></p>
+</article>
+<script type="module" src="sheet.js"></script>
+</body>
+</html>

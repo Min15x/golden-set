@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Golden Set</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="setline">
+    <label for="set">Chatbot</label>
+    <select id="set"></select>
+    <button id="set-new" class="plain" type="button">New</button>
+    <button id="set-edit" class="plain" type="button">Rename</button>
+  </div>
+  <form id="set-form" class="setline" hidden>
+    <label for="set-name" id="set-name-label">Name</label>
+    <input id="set-name" maxlength="60" required>
+    <button class="plain" type="submit">Save name</button>
+    <button id="set-cancel" class="plain" type="button">Cancel</button>
+  </form>
+  <div class="progress">
+    <div id="tiles" role="img"></div>
+    <p id="count"></p>
+  </div>
+</header>
+
+<nav>
+  <button id="tab-add" type="button" aria-pressed="true">Add a case</button>
+  <button id="tab-list" type="button" aria-pressed="false">Cases</button>
+</nav>
+
+<main id="view-add">
+  <form id="case">
+    <label for="question">Customer’s question</label>
+    <textarea id="question" rows="3" placeholder="Highlight it on the page, right-click, then Save as question. Or paste it here."></textarea>
+    <label for="answer">What the bot said</label>
+    <textarea id="answer" rows="5" placeholder="Highlight the reply, right-click, then Save as answer. Or paste it here."></textarea>
+    <p id="masked" class="note" role="status" hidden></p>
+
+    <fieldset>
+      <legend>Was it right?</legend>
+      <label class="v right"><input type="radio" name="verdict" value="right"><span>Right</span></label>
+      <label class="v wrong"><input type="radio" name="verdict" value="wrong"><span>Wrong</span></label>
+      <label class="v person"><input type="radio" name="verdict" value="person"><span>Should go to a person</span></label>
+    </fieldset>
+
+    <label for="expected" id="expected-label">What it should have said</label>
+    <textarea id="expected" rows="3"></textarea>
+
+    <label for="risk">What’s at risk if it’s wrong?</label>
+    <select id="risk"></select>
+
+    <p id="error" role="alert"></p>
+    <div class="actions">
+      <button id="save" class="main" type="submit">Save case</button>
+      <button id="clear" class="plain" type="button">Clear</button>
+    </div>
+    <p id="saved" class="note" role="status"></p>
+  </form>
+</main>
+
+<main id="view-list" hidden>
+  <div class="exports">
+    <button id="sheet" class="main" type="button">Open result sheet</button>
+    <button id="x-csv" type="button">Spreadsheet</button>
+    <button id="x-promptfoo" type="button">promptfoo tests</button>
+    <button id="x-jsonl" type="button">JSONL</button>
+  </div>
+  <ol id="cases"></ol>
+  <p id="empty" class="note">No cases yet. Open your chatbot, ask it something a customer would ask, and save the answer.</p>
+  <button id="set-remove" class="plain danger" type="button">Delete this chatbot and its cases</button>
+</main>
+
+<footer>
+  <p>Saved only in this browser. Check for names before you share a file.</p>
+  <p>Golden Set by <a href="https://min15x.com/?utm_source=golden-set&utm_medium=extension" target="_blank" rel="noopener">min15x</a></p>
+</footer>
+<script type="module" src="panel.js"></script>
+</body>
+</html>
