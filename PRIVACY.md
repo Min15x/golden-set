@@ -24,6 +24,10 @@ Emails, phone numbers and card numbers are replaced before anything is stored. T
 
 It has no account, no analytics, no advertising and no server. It doesn't sell or share data.
 
+## Limited Use
+
+Golden Set's use of information received from Chrome's APIs follows the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements.
+
 ## Deleting your data
 
 Delete a single case or a whole chatbot in the panel. Removing the extension from Chrome deletes everything. Files you exported stay where you saved them.

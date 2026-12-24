@@ -48,7 +48,7 @@ Made by Burhan Mujahid at min15x, who builds and repairs AI agents.
 
 **Remote code:** No.
 
-**Data use:** The extension handles website content that the user highlights, and keeps it only on the user's computer. Read each data type in the form, answer it truthfully on that basis, and tick the three certifications if you agree with them.
+**Data use:** Tick **Website content** only. Google asks for this even when the data never leaves the user's computer. Then read the certifications and tick them if you agree.
 
 ## Images in this folder
 
