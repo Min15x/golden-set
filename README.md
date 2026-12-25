@@ -12,6 +12,8 @@ Your chatbot looked good in the demo. How often is it right? You need real quest
 
 ## Collect cases with the extension
 
+[Watch the 31-second demo](store/demo.mp4). The clinic in it is made up.
+
 1. Highlight a customer's question, right-click, and choose **Save as question**.
 2. Highlight the bot's reply and choose **Save as answer**.
 3. Mark it **Right**, **Wrong** or **Should go to a person**, and write what it should have said.
