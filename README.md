@@ -12,7 +12,7 @@ Your chatbot looked good in the demo. How often is it right? You need real quest
 
 ## Collect cases with the extension
 
-[Watch the 31-second demo](store/demo.mp4). The clinic in it is made up.
+[Watch the 31-second demo](https://min15x.com/golden-set). The clinic in it is made up.
 
 1. Highlight a customer's question, right-click, and choose **Save as question**.
 2. Highlight the bot's reply and choose **Save as answer**.
@@ -30,7 +30,7 @@ The Chrome Web Store version is on its way. Until then:
 
 ### Your data stays with you
 
-The extension has no account, no server and no tracking. It can read a page only when you right-click and save something from it. Emails, phone numbers and card numbers are masked before anything is stored. **Names aren't detected**, so check for those before you share a file. The full details are in [PRIVACY.md](PRIVACY.md).
+The extension has no account, no server and no tracking. It can read a page only when you right-click and save something from it. Emails, phone numbers and card numbers are masked before anything is stored, but the check can miss some. **Names aren't detected.** Read your cases before you share a file. The full details are in [PRIVACY.md](PRIVACY.md).
 
 ## Start from a pack
 
